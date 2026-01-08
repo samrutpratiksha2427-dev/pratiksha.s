@@ -1,0 +1,40 @@
+body {
+background:url() no-repeat fixed; background-size:cover;
+    font-family: Arial;
+color:black;
+    margin: 0;
+    padding: 0;
+
+}
+header {
+    background-color: #F0E68C;
+    color: black;
+    text-align: center;
+    padding: 20px;
+}
+nav {
+    background-color:#222;
+    text-align: center;
+}
+nav a {
+    color: red;
+    padding: 12px 15px;
+    text-decoration: none;
+    display: inline-block;
+}
+nav a:hover {
+    background-color: #3b5998;
+}
+section {
+    padding:100px;
+color:#bgob27;
+
+
+}
+footer {
+    background-color:#F0E68C;
+    color: red;
+    text-align: center;
+    padding: 10px;
+}
+
